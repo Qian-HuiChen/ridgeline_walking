@@ -4,25 +4,6 @@
 #import package
 import os,math
 import numpy as np
-import matplotlib.pyplot as plt
-from astropy.io import fits
-import matplotlib.colors as mcolors
-from scipy.optimize import curve_fit
-from scipy import ndimage, signal
-import warnings
-from scipy.interpolate import UnivariateSpline
-warnings.filterwarnings('ignore')
-Pi = math.pi
-font1 = {'family' : 'Times New Roman',
-'weight' : 'black',
-'size'   : 18}
-font2 = {'family' : 'Times New Roman',
-'weight' : 'black',
-'size'   : 22}
-plt.style.use('seaborn-poster')
-plt.rcParams['axes.grid'] = 'False'
-plt.rcParams['grid.alpha'] = 0.3
-
 
 def get_ellipse(e_x, e_y, a, b, e_angle):                        #e_angle 跟x正半轴夹角
     angles_circle = np.arange(0, 2 * np.pi, 0.01)
