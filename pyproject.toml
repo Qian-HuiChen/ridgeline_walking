@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ridgeline_walking"
+version = "0.1.0"
+description = "Find spiral-arm pixels in galaxy images by ridge walking in the azimuth-radius phase diagram"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+plot = ["matplotlib", "cmasher"]
+examples = ["matplotlib", "cmasher", "astropy", "jupyter"]
+gui = ["matplotlib", "cmasher", "astropy", "streamlit"]
+
+[tool.setuptools]
+packages = ["Ridgeline_walking"]
