@@ -5,18 +5,27 @@ An example image (young star mass map of Auriga Halo~23 L3 at z = 0) is given in
 
 ## Install
 
-You may clone this repository to your local and then run the following commands to install
+You can clone this repository to your local and then run the following commands to install:
 
 ```bash
-pip install -e .
-pip install -e ".[examples]" 
+git clone https://github.com/Qian-HuiChen/ridgeline_walking.git
+cd ridgeline_walking
+pip install .
 ```
 
-## Graphical interface
-
-Install the optional GUI dependencies and launch the application:
+To install optional dependencies for plotting and graphic interface, please call:
 
 ```bash
+pip install ".[plot]"
+pip install ".[gui]"
+```
+
+## Launch the graphical interface
+
+To launch the application:
+
+```bash
+cd ridgeline_walking
 streamlit run app.py
 ```
 

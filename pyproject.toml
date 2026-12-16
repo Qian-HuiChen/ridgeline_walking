@@ -24,16 +24,14 @@ keywords = [
 
 requires-python = ">=3.11"
 dependencies = [
-	"numpy", 
-	"scipy", 
-	"matplotlib", 
-	"astropy",
-    "streamlit",
-    "cmasher"
+    "numpy",
+    "scipy",
 ]
 
 [project.optional-dependencies]
-examples = ["jupyter"]
+plot = ["matplotlib", "cmasher"]
+examples = ["matplotlib", "cmasher", "astropy", "jupyter"]
+gui = ["matplotlib", "cmasher", "astropy", "streamlit"]
 
 [tool.setuptools]
 packages = ["Ridgeline_walking"]
