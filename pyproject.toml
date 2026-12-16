@@ -7,13 +7,37 @@ name = "ridgeline_walking"
 version = "0.1.0"
 description = "Find spiral-arm pixels in galaxy images by ridge walking in the azimuth-radius phase diagram"
 readme = "README.md"
+
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+	{name = "Qian-Hui Chen"}
+]
+
+keywords = [
+    "astronomy",
+    "astrophysics",
+    "galaxies",
+    "spiral-arms",
+    "scientific-computing"
+]
+
 requires-python = ">=3.11"
-dependencies = ["numpy", "scipy"]
+dependencies = [
+	"numpy", 
+	"scipy", 
+	"matplotlib", 
+	"astropy",
+    "streamlit",
+    "cmasher"
+]
 
 [project.optional-dependencies]
-plot = ["matplotlib", "cmasher"]
-examples = ["matplotlib", "cmasher", "astropy", "jupyter"]
-gui = ["matplotlib", "cmasher", "astropy", "streamlit"]
+examples = ["jupyter"]
 
 [tool.setuptools]
 packages = ["Ridgeline_walking"]
+
+[project.urls]
+Homepage = "https://github.com/Qian-HuiChen/ridgeline_walking"
+Repository = "https://github.com/Qian-HuiChen/ridgeline_walking"

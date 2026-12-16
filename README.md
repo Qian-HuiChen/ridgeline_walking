@@ -5,9 +5,11 @@ An example image (young star mass map of Auriga Halo~23 L3 at z = 0) is given in
 
 ## Install
 
+You may clone this repository to your local and then run the following commands to install
+
 ```bash
-pip install -e .            # numpy + scipy
-pip install -e ".[plot]"    # + matplotlib for the plotting helpers
+pip install -e .
+pip install -e ".[examples]" 
 ```
 
 ## Graphical interface
@@ -15,7 +17,6 @@ pip install -e ".[plot]"    # + matplotlib for the plotting helpers
 Install the optional GUI dependencies and launch the application:
 
 ```bash
-pip install -e ".[gui]"
 streamlit run app.py
 ```
 
@@ -53,3 +54,9 @@ Conventions: images are `image[y, x]`; `pa` is measured counter-clockwise from t
 Please see the example.ipynb for more detailed instructions. 
 
 For any feedback or questions, please contact the author (Qianhui Chen).
+
+## Citation
+
+If you use this software in your research, please cite:
+
+[**How Mergers and Flybys Shape Azimuthal Age Patterns in Spiral Galaxies (Chen et al. 2025)**](https://doi.org/10.1093/mnras/stag013)
